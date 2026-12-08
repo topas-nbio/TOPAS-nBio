@@ -2,7 +2,7 @@
 # This example display the track of chemistry species.
 # The tracks can be accesed by the scorer manager
 #
-Ph/Default/Modules = 2 "g4em-dna_opt4" "g4em-dna-chemistry"
+Ph/Default/Modules = 2 "TsEmDNAPhysics" "g4em-dna-chemistry"
 
 d:Ge/World/HLX= 15 nm
 d:Ge/World/HLY= 15 nm

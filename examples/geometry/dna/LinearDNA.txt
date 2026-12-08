@@ -39,7 +39,7 @@ s:Ge/MyDNA/Backbone2/Color="blue"
 s:Ge/MyDNA/Backbone2/DrawingStyle="solid"
 
 #Set Physics:
-sv:Ph/Default/Modules = 1 "g4em-dna_opt4"
+sv:Ph/Default/Modules = 1 "TsEmDNAPhysics"
 
 s:So/Disk/Type = "Beam" 
 s:So/Disk/Component =  "BeamPosition" 

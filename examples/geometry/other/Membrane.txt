@@ -61,7 +61,7 @@ s:Ge/MyCell/Lipidtail/DrawingStyle="solid"
 s:Ge/MyCell/Channel/Color="red"
 s:Ge/MyCell/Channel/DrawingStyle="solid"
 
-Ph/Default/Modules = 1 "g4em-dna_opt4"
+Ph/Default/Modules = 1 "TsEmDNAPhysics"
 
 s:Gr/ViewA/Type = "OpenGL"
 #i:Gr/ViewA/WindowSizeX = 1024

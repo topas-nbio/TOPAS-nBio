@@ -37,7 +37,7 @@ d:Ge/MyChromatinFiber/TransX=100 nm
 s:Ge/MyChromatinFiber/DrawingStyle = "Solid"
 s:Ge/MyChromatinFiber/Color = "orange"
 
-Ph/Default/Modules = 1 "g4em-dna_opt4"
+Ph/Default/Modules = 1 "TsEmDNAPhysics"
 
 #Score dose to DNA volume
 s:Sc/DNAScorer/Quantity = "DoseToMedium"

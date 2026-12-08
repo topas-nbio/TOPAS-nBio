@@ -6,7 +6,7 @@ i:Ts/Seed = 1
 
 
 ## ---------------- Choose physics ----------------  ##
-sv:Ph/Default/Modules = 1 "g4em-dna_opt4"
+sv:Ph/Default/Modules = 1 "TsEmDNAPhysics"
 d:Ph/Default/CutForAllParticles = 1.0 nm
 
 ## ---------------- Visualisation ----------------  ##
