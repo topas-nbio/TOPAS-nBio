@@ -13,7 +13,7 @@
 # 
 
 i:Ts/NumberOfThreads = 4
-sv:Ph/Default/Modules = 2 "g4em-dna" "g4em-dna-chemistry"
+sv:Ph/Default/Modules = 2 "TsEmDNAPhysics" "g4em-dna-chemistry"
 b:Ch/Default/ChemicalStageTransportActive = "True"
 
 d:Ge/World/HLX= 100 cm

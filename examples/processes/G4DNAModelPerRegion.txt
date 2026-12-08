@@ -43,7 +43,7 @@ s:Ge/MyCell/Mitochondria/DrawingStyle="solid"
 # Define condensed-history em model anywhere
 sv:Ph/Default/Modules = 1 "g4em-livermore"
 # But geant4-dna in the G4DNA region. 
-s:Ph/Default/ForRegion/G4DNA/ActiveG4EmModelFromModule = "g4em-dna"
+s:Ph/Default/ForRegion/G4DNA/ActiveG4EmModelFromModule = "g4em-dna_opt4"
 
 # Shoot few particles
 d:So/Demo/BeamEnergy = 100 MeV

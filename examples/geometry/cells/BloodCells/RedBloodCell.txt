@@ -19,7 +19,7 @@ d:Ge/MyCell/RBCWidth=1 um
 s:Ge/MyCell/Color="red"
 s:Ge/MyCell/DrawingStyle = "Solid"
 
-Ph/Default/Modules = 1 "g4em-dna"
+Ph/Default/Modules = 1 "TsEmDNAPhysics"
 
 # Set a source
 s:So/Example/Type                     = "Beam"

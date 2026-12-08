@@ -20,7 +20,7 @@ s:Ge/MyCell/Nucleus/Material="G4_WATER"
 s:Ge/MyCell/Nucleus/Color="purple"
 s:Ge/MyCell/Nucleus/DrawingStyle = "Solid"
 
-Ph/Default/Modules = 1 "g4em-dna"
+Ph/Default/Modules = 1 "TsEmDNAPhysics"
 
 s:So/Disk/Type = "Beam" 
 s:So/Disk/Component =  "BeamPosition" 

@@ -1,4 +1,4 @@
 
 ## ---------------- Physics ----------------  ##
-sv:Ph/Default/Modules = 1 "g4em-dna"
+sv:Ph/Default/Modules = 1 "TsEmDNAPhysics"
 d:Ph/Default/CutForAllParticles = 1.0 nm

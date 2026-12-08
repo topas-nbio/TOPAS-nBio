@@ -15,7 +15,7 @@ i:Ts/NumberOfThreads = 1
 
 b:Ts/ShowCPUTime = "True"
 
-sv:Ph/Default/Modules = 1 "g4em-dna"
+sv:Ph/Default/Modules = 1 "TsEmDNAPhysics"
 
 s:So/Demo/BeamParticle = "GenericIon(6,12)"
 d:So/Demo/BeamEnergy   = 12 MeV

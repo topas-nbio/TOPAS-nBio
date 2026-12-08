@@ -26,7 +26,7 @@ i:So/Demo/NumberOfHistoriesInRun = 1
 ## --------------------------- General -------------------------------------  ##
 #@@@@ DaMaRiS is only single threaded.
 i:Ts/NumberOfThreads = 1
-sv:Ph/Default/Modules = 2 "g4em-dna" "DrEmDNAChemistry"
+sv:Ph/Default/Modules = 2 "TsEmDNAPhysics" "DrEmDNAChemistry"
 i:Ts/ChemistryVerbosity = 1
 includeFile = TOPASChemistry.txt
 includeFile = motion.txt
