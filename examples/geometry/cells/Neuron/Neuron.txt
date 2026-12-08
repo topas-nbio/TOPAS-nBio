@@ -41,7 +41,7 @@ s:Ge/Neuron/BasalDendrite/Color = "white"
 s:Ge/Neuron/ApicalDendrite/Material="G4_WATER"
 s:Ge/Neuron/ApicalDendrite/Color = "blue"
 
-Ph/Default/Modules = 1 "g4em-dna"
+Ph/Default/Modules = 1 "g4em-dna_opt4"
 
 #Example of a beam 
 s:So/Disk/Type = "Beam" 

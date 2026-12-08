@@ -1,5 +1,5 @@
 #
-sv:Ph/Default/Modules = 1 "g4em-dna" 
+sv:Ph/Default/Modules = 1 "g4em-dna_opt4"
 
 Ge/World/HLX = 0.5 um
 Ge/World/HLY = 0.5 um

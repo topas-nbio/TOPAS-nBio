@@ -34,7 +34,7 @@ s:Ge/MyDNA/Backbone2/Material="G4_WATER"
 s:Ge/MyDNA/Backbone2/Color="blue"
 s:Ge/MyDNA/Backbone2/DrawingStyle="solid"
 
-sv:Ph/Default/Modules = 1 "g4em-dna"
+sv:Ph/Default/Modules = 1 "g4em-dna_opt4"
 
 #Define a beam type
 s:So/Disk/Type = "Beam" 

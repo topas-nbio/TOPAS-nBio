@@ -35,7 +35,7 @@ s:Ge/MyDNA/Backbone1/DrawingStyle="solid"
 s:Ge/MyDNA/Backbone2/Color="blue"
 s:Ge/MyDNA/Backbone2/DrawingStyle="solid"
 
-sv:Ph/Default/Modules = 1 "g4em-dna"
+sv:Ph/Default/Modules = 1 "g4em-dna_opt4"
 
 # -- Scorer --
 s:Sc/DNADamageScorer/Quantity				= "DNADamageStepByStep"

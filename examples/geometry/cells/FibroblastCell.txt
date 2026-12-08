@@ -30,7 +30,7 @@ s:Ge/MyCell/Mitochondria/Material="G4_WATER"
 s:Ge/MyCell/Mitochondria/Color="green"
 s:Ge/MyCell/Mitochondria/DrawingStyle="solid"
 
-Ph/Default/Modules = 1 "g4em-dna"
+Ph/Default/Modules = 1 "g4em-dna_opt4"
 
 # Set a source
 s:So/Example/Type                     = "Beam"

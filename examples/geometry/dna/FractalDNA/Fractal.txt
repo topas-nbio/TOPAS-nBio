@@ -21,7 +21,7 @@ s:Ge/MyDNA/Color = "white"
 #Set flag to simulate full DNA fibers, this will slow down the simulation significantly.
 b:Ge/MyDNA/BuildBases = "false"
 
-sv:Ph/Default/Modules = 1 "g4em-dna"
+sv:Ph/Default/Modules = 1 "g4em-dna_opt4"
 
 s:So/Disk/Type = "Beam" 
 s:So/Disk/Component =  "BeamPosition" 
